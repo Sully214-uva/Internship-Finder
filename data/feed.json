@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T23:58:50.460962+00:00",
-  "count": 20,
+  "generated_at": "2026-12-31T20:27:58.424979+00:00",
+  "count": 21,
   "postings": [
     {
       "id": "web:https://www.foreign.senate.gov/about/internships",
@@ -136,6 +136,33 @@
       "fit_with_plans": "CNAS aligns perfectly with your long-term policymaking goal and your interest in defense, technology, and foreign policy integration. It's a springboard toward NSC, State Department, or defense-focused congressional advisory work.",
       "difficulty": "Moderately competitive for a sophomore; CNAS is prestigious and selective, but your strong GPA, Foreign Affairs BA focus, and clear articulation of interest in national security + tech policy should make you a credible candidate if you can speak to why Nye's work resonates with you.",
       "approach": "Apply directly and in your cover letter, connect Nye's work on leadership and great-power competition to your interest in tech-enabled defense strategy. Mention one or two recent CNAS papers on China, defense tech, or S&T policy that align with your goals. Request to speak with current or past interns about the program's focus."
+    },
+    {
+      "id": "web:https://www.cnas.org/careers/fellow-senior-fellow-2",
+      "title": "Fellow / Senior Fellow, Technology and National Security Program",
+      "org": "CNAS \u2014 careers",
+      "location": "",
+      "url": "https://www.cnas.org/careers/fellow-senior-fellow-2",
+      "summary": "",
+      "source": "CNAS \u2014 careers",
+      "first_seen": "2026-12-31T20:27:29.522658+00:00",
+      "relevant": true,
+      "relevance_score": 82,
+      "category": "think tank",
+      "fit_tier": "strong",
+      "strengths": [
+        "CNAS is a top-tier think tank with deep expertise in defense, national security, and technology governance\u2014exactly your stated long-term policy focus.",
+        "Fellowship programs typically offer mentorship, policy research experience, and direct exposure to defense/tech policy networks that feed into government and legislative roles.",
+        "CNAS publishes influential work on defense procurement, emerging tech, and international security strategy; association builds credibility for your eventual move into cabinet-advisory or congressional work."
+      ],
+      "weaknesses": [
+        "As a rising sophomore, you are likely underqualified for even a 'Fellow' (junior) role\u2014these typically expect recent undergrad/grad completers or those with 1\u20132 years of professional experience.",
+        "The posting provides no description; you cannot assess mentorship quality, project fit, or whether it aligns with materials-science policy specifically.",
+        "Think tank roles, while excellent for expertise-building, do not directly move you toward elected office or entrepreneurship if those become your primary path."
+      ],
+      "fit_with_plans": "CNAS aligns perfectly with your policymaking goal (legislative and cabinet advisory) and your focus on defense + tech in governance. A fellowship here would build your expertise, network, and credibility before graduate school and government service.",
+      "difficulty": "Competitive and likely out of reach as a sophomore; CNAS typically hires fellows at the postgrad or early-career stage. You would need exceptional credentials, prior research experience, or a strong personal referral.",
+      "approach": "Contact CNAS directly to ask about summer internships, research assistant roles, or other entry-level pathways for undergraduates. Demonstrate specific interest in their defense-tech work (e.g., cite a recent paper). Build a track record of policy research, then reapply for a fellowship role after graduation or during your MPP."
     },
     {
       "id": "web:https://www.cnas.org/people?group=joseph-s-nye",
